@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O.B. Montessori Center - Fairview Home Page</title>
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+body {
+    background-color: #eff2f5;
+    font-family: Arial;
+    color :#0b1116;
+    }
+
+     .sidebar {
+        width: 100px;
+        background-color: #5197a5;
+        height: 100%;
+        position: fixed;
+        box-shadow: 5px 0 5px rgba(0,0,0,0.2);
+    }
+    .sidebar ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+    }
+    .navbar-nav .nav-link{
+                color: #c9346b;
+                font-weight: bold;
+                font-family: "Monstserrat", Arial, sans-serif;
+            }
+    .navbar-nav .nav-link:hover {
+                color:  #0a4c86;
+                font-weight: bolder;
+                transition: 0.35s;
+            }
+            nav {
+                background-color: white;
+                box-shadow: 5px 0 5px rgba(0,0,0,0.2);
+            }
+    .listcontainer {
+        margin-top: 20px;
+        padding: 0;
+        display: flex;
+    }
+    .btn:hover{
+    box-shadow: 0 6px 15px rgba(9, 44, 94, 0.1);
+    transform: scale(1.02);
+    }
+    .card {
+    background-color: white;
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+        .card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+    transition: 0.3s;
+        }
+        img:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+    transition: 0.3s;
+        }
+        .header:hover {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: translateY(-2px);
+            transition: 0.3s;
+        }
+        .col-md-3:hover {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: translateY(-4px);
+            transition: 0.3s;
+        }
+</style>
+</head>
+<body>
+    
+    <div class="sidebar">
+
+        <nav class="navbar navbar-expand-md fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="obmc.jpeg" style="width: 60px;">
+                </a>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html" style="font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: 30px;">"Seipsum Facit Persona"</a></li>
+                      </ul>
+                    <div>
+                         <button class="btn" style="background-color: #5197a5; border-radius: 20px;"><a href="list.html" style="text-decoration: none; color: white;">Classmate List</a></button>
+                        <button class="btn" style="background-color: #5197a5; border-radius: 20px;"><a href="attendance.html" style="text-decoration: none; color: white;">Attendance Checker</a></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <br><br><br><br>
+
+        <div class="listcontainer">
+            <ul>
+                <li><a href="index.html" style="color: white; text-decoration: none; font-weight: bold; display: block; padding: 10px; padding-left: 20px; background-color: #326772; border-top-right-radius: 10px; border-bottom-right-radius: 10px;"><img src="shouse.png" style="width: 55px; border-radius: 10px;" title="Home"></a></li>
+                <li><a href="attendance.html" style="color: white; text-decoration: none; font-weight: bold; display: block; padding: 10px; padding-left: 20px;"><img src="attendance.png" style="width: 55px; border-radius: 10px;" title="Attendance Checker"></a></li>            
+                <li><a href="list.html" style="color: white; text-decoration: none; font-weight: bold; display: block; padding: 10px; padding-left: 20px;"><img src="classmates.png" style="width: 55px; border-radius: 10px;" title="List of Classmates"></a></li>            
+            </ul>
+        </div>
+    </div>
+    <br><br><br><br>
+
+    <br><br>
+    <div class="container mt-6" style="max-width: 1000px; background-color: white; border-radius: 60px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); padding: 20px;">
+        <div class="header" style="text-align: center; border-radius: 24px;">
+            <h2 style="font-family: 'Arial', serif; font-weight: bold; color: white; background-color: #326772; padding: 10px; border-radius: 24px;">The End of an Era - 10 Emerald</h2>
+        </div>
+    </div>
+    <br>
+        <div class="container mt-6" style="max-width: 800px; background-color: white; border-radius: 45px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); padding: 20px;">
+            <p style="font-size: 18px; color: #555; text-align: justify; padding-top: 10px;">"After a successful and tiresome academic year, we reflect on the journey of our beloved Grade 10 Emerald. Throughout the journey, some found their calling, while others fell down after facing numerous challenges. But one thing was certain: no one was left behind. Through the ups and downs, we have grown stronger and more resilient. Now, it is our time to enjoy the fruits of our labor."</p>
+            <img src="lucas.png" alt="Lucas quote" style="border-radius: 50px; width: 300px;">
+            <br><br>
+            <p style="font-size: 18px; color: #555; text-align: justify; padding-top: 24px;">"The journey has been long, but the memories we've made are priceless. We rejoiced when things went well, we cried when things didn't, we laughed when things were fun, and we learned when things were challenging. Cheers to more adventures ahead!"</p>
+            <img src="adrian.png" alt="Adrian quote" style="border-radius: 50px; width: 300px;">
+        </div>
+    
+        <br>
+<br><br>
+<div class="Photos">
+    <div class="container mt-6" style="max-width: 1000px; background-color: white; border-radius: 60px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); padding: 20px;">
+        <div class="header" style="text-align: center; border-radius: 24px;">
+            <h2 style="font-family: 'Arial', serif; font-weight: bold; color: white; background-color: #326772; padding: 10px; border-radius: 24px;">Memories of Grade 10 Emerald</h2>
+        </div>
+    </div>
+    <br><br>
+    <div class="container3">
+        <div class="row justify-content-center text-center">
+            <div class="col-md-3" style="background-color: white; width: 220px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); border-radius: 5px; padding: 10px; margin: 10px;">
+                <img src="empty.png" id="emerald1" alt="Emerald Photo 1" style="width: 180px;  padding-top: 10px;">
+                <div id="output1" style="border-top: 2px solid rgb(201, 201, 201); color: #555; margin: 10px; padding: 10px;"></div>
+                <button class="btn" py-click="add_photo1" style="background-color: #d1034f; border: none; border-radius: 20px;color: white; width: 150px; margin-top: 10px;">Reveal</button>
+            </div>
+            <div class="col-md-3" style="background-color: white; width: 220px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); border-radius: 5px; padding: 10px; margin: 10px;">
+                <img src="empty.png" id="emerald2" alt="Emerald Photo 2" style="width: 180px; padding-top: 10px;">
+                <div id="output2" style="border-top: 2px solid rgb(201, 201, 201); color: #555; margin: 10px; padding: 10px;"></div>
+                <button class="btn" py-click="add_photo2" style="background-color: #d1034f; border: none; border-radius: 20px;color: white; width: 150px; margin-top: 10px;">Reveal</button>
+            </div>
+            <div class="col-md-3" style="background-color: white; width: 220px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); border-radius: 5px; padding: 10px; margin: 10px;">
+                <img src="empty.png" id="emerald3" alt="Emerald Photo 3" style="width: 180px;  padding-top: 10px;">
+                <div id="output3" style="border-top: 2px solid rgb(201, 201, 201); color: #555; margin: 10px; padding: 10px;"></div>
+                <button class="btn" py-click="add_photo3" style="background-color: #d1034f; border: none; border-radius: 20px;color: white; width: 150px; margin-top: 10px;">Reveal</button>
+            </div>
+            <div class="col-md-3" style="background-color: white; width: 220px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); border-radius: 5px; padding: 10px; margin: 10px;">
+                <img src="empty.png" id="emerald4" alt="Emerald Photo 4" style="width: 180px;  padding-top: 10px;">
+                <div id="output4" style="border-top: 2px solid rgb(201, 201, 201); color: #555; margin: 10px; padding: 10px;"></div>
+                <button class="btn" py-click="add_photo4" style="background-color: #d1034f; border: none; border-radius: 20px;color: white; width: 150px; margin-top: 10px;">Reveal</button>
+            </div>
+        </div>
+        <br><br>
+       <div class="row justify-content-center text-center">
+        <div class="col-md-3" style="background-color: white; width: 250px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); border-radius: 5px; padding: 10px; margin: 10px;">
+            <img src="empty.png" id="emerald5" alt="Emerald Photo 5" style="width: 180px;  padding-top: 10px;">
+            <div id="output5" style="border-top: 2px solid rgb(201, 201, 201); color: #555; margin: 10px; padding: 10px;"></div>
+            <button class="btn" py-click="add_photo5" style="background-color: #d1034f; border: none; border-radius: 20px;color: white; width: 150px; margin-top: 10px;">Reveal</button>
+        </div>
+        <div class="col-md-3" style="background-color: white; width: 250px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); border-radius: 5px; padding: 10px; margin: 10px;">
+            <img src="empty.png" id="emerald6" alt="Emerald Photo 6" style="width: 180px;  padding-top: 10px;">
+            <div id="output6" style="border-top: 2px solid rgb(201, 201, 201); color: #555; margin: 10px; padding: 10px;"></div>
+            <button class="btn" py-click="add_photo6" style="background-color: #d1034f; border: none; border-radius: 20px;color: white; width: 150px; margin-top: 10px;">Reveal</button>
+        </div>
+        <div class="col-md-3" style="background-color: white; width: 250px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); border-radius: 5px; padding: 10px; margin: 10px;">
+            <img src="empty.png" id="emerald7" alt="Emerald Photo 7" style="width: 180px;  padding-top: 10px;">
+            <div id="output7" style="border-top: 2px solid rgb(201, 201, 201); color: #555; margin: 10px; padding: 10px;"></div>
+            <button class="btn" py-click="add_photo7" style="background-color: #d1034f; border: none; border-radius: 20px;color: white; width: 150px; margin-top: 10px;">Reveal</button>
+        </div>
+        <div class="col-md-3" style="background-color: white; width: 250px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); border-radius: 5px; padding: 10px; margin: 10px;">
+            <img src="empty.png" id="emerald8" alt="Emerald Photo 8" style="width: 180px;  padding-top: 10px;">
+            <div id="output8" style="border-top: 2px solid rgb(201, 201, 201); color: #555; margin: 10px; padding: 10px;"></div>
+            <button class="btn" py-click="add_photo8" style="background-color: #d1034f; border: none; border-radius: 20px;color: white; width: 150px; margin-top: 10px;">Reveal</button>
+        </div>
+    </div>
+</div>
+<br><br>
+<footer>
+    <div style="text-align: center; color: #555; font-size: 14px;">
+        2026 O.B. Montessori Center. All rights reserved. @Lucas T. Reyes & Adrian Erick V. Gavina 10 - Emerald SY 25-26
+        <br><br>
+    </div>
+</footer>
+<py-script src="main.py"></py-script>
+</body>
+</html>
